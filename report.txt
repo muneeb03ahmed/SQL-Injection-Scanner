@@ -1,0 +1,9 @@
+SQL Injection Scanner Report
+============================
+This file will be populated automatically when you run the scanner.2026-03-12 14:48:50 | INFO | Starting scan on target: http://127.0.0.1/test.php?id=1
+2026-03-12 14:48:50 | INFO | Parameters found: id
+2026-03-12 15:03:15 | INFO | Starting scan on target: http://127.0.0.1:5000/test.php?id=1
+2026-03-12 15:03:15 | INFO | Parameters found: id
+2026-03-12 15:03:15 | INFO | Testing parameter: id
+2026-03-12 15:03:15 | WARNING | Possible SQLi | parameter=id | payload=' OR '1'='1 | reason=SQL error pattern: sql syntax | HTTP status changed from 200 to 500 | url=http://127.0.0.1:5000/test.php?id=1%27+OR+%271%27%3D%271
+2026-03-12 15:03:16 | WARNING | Possible SQLi | parameter=id | payload=' OR 1=1 -- | reason=SQL error pattern: sql syntax | HTTP status changed from 200 to 500 | url=http://127.0.0.1:5000/test.php?id=1%27+OR+1%3D1+--
